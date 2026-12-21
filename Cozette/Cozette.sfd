@@ -21,7 +21,7 @@ OS2Version: 1
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: -2082812035
-ModificationTime: 1797556756
+ModificationTime: 1797823303
 PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
@@ -119,11 +119,11 @@ DisplaySize: 13
 AntiAlias: 1
 FitToEm: 0
 WidthSeparation: 307
-WinInfo: 3488 16 13
+WinInfo: 11856 16 13
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 524288 262144 174762 0 -1048576 174762 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-BeginChars: 1114112 9411
+BeginChars: 1114112 9526
 
 StartChar: uni0000
 Encoding: 0 0 0
@@ -76939,8 +76939,813 @@ Width: 1024
 Flags: HW
 LayerCount: 2
 EndChar
+
+StartChar: uni2E80
+Encoding: 11904 11904 9411
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E81
+Encoding: 11905 11905 9412
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E82
+Encoding: 11906 11906 9413
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E83
+Encoding: 11907 11907 9414
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E84
+Encoding: 11908 11908 9415
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E85
+Encoding: 11909 11909 9416
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E86
+Encoding: 11910 11910 9417
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E87
+Encoding: 11911 11911 9418
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E88
+Encoding: 11912 11912 9419
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E89
+Encoding: 11913 11913 9420
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E8A
+Encoding: 11914 11914 9421
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E8B
+Encoding: 11915 11915 9422
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E8C
+Encoding: 11916 11916 9423
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E8D
+Encoding: 11917 11917 9424
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E8E
+Encoding: 11918 11918 9425
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E8F
+Encoding: 11919 11919 9426
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E90
+Encoding: 11920 11920 9427
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E91
+Encoding: 11921 11921 9428
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E92
+Encoding: 11922 11922 9429
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E93
+Encoding: 11923 11923 9430
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E94
+Encoding: 11924 11924 9431
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E95
+Encoding: 11925 11925 9432
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E96
+Encoding: 11926 11926 9433
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E97
+Encoding: 11927 11927 9434
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E98
+Encoding: 11928 11928 9435
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E99
+Encoding: 11929 11929 9436
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E9B
+Encoding: 11931 11931 9437
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E9C
+Encoding: 11932 11932 9438
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E9D
+Encoding: 11933 11933 9439
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E9E
+Encoding: 11934 11934 9440
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2E9F
+Encoding: 11935 11935 9441
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA0
+Encoding: 11936 11936 9442
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA1
+Encoding: 11937 11937 9443
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA2
+Encoding: 11938 11938 9444
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA3
+Encoding: 11939 11939 9445
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA4
+Encoding: 11940 11940 9446
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA5
+Encoding: 11941 11941 9447
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA6
+Encoding: 11942 11942 9448
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA7
+Encoding: 11943 11943 9449
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA8
+Encoding: 11944 11944 9450
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EA9
+Encoding: 11945 11945 9451
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EAA
+Encoding: 11946 11946 9452
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EAB
+Encoding: 11947 11947 9453
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EAC
+Encoding: 11948 11948 9454
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EAD
+Encoding: 11949 11949 9455
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EAE
+Encoding: 11950 11950 9456
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EAF
+Encoding: 11951 11951 9457
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB0
+Encoding: 11952 11952 9458
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB1
+Encoding: 11953 11953 9459
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB2
+Encoding: 11954 11954 9460
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB3
+Encoding: 11955 11955 9461
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB4
+Encoding: 11956 11956 9462
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB5
+Encoding: 11957 11957 9463
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB6
+Encoding: 11958 11958 9464
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB7
+Encoding: 11959 11959 9465
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB8
+Encoding: 11960 11960 9466
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EB9
+Encoding: 11961 11961 9467
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EBA
+Encoding: 11962 11962 9468
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EBB
+Encoding: 11963 11963 9469
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EBC
+Encoding: 11964 11964 9470
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EBD
+Encoding: 11965 11965 9471
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EBE
+Encoding: 11966 11966 9472
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EBF
+Encoding: 11967 11967 9473
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC0
+Encoding: 11968 11968 9474
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC1
+Encoding: 11969 11969 9475
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC2
+Encoding: 11970 11970 9476
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC3
+Encoding: 11971 11971 9477
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC4
+Encoding: 11972 11972 9478
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC5
+Encoding: 11973 11973 9479
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC6
+Encoding: 11974 11974 9480
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC7
+Encoding: 11975 11975 9481
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC8
+Encoding: 11976 11976 9482
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EC9
+Encoding: 11977 11977 9483
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ECA
+Encoding: 11978 11978 9484
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ECB
+Encoding: 11979 11979 9485
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ECC
+Encoding: 11980 11980 9486
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ECD
+Encoding: 11981 11981 9487
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ECE
+Encoding: 11982 11982 9488
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ECF
+Encoding: 11983 11983 9489
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED0
+Encoding: 11984 11984 9490
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED1
+Encoding: 11985 11985 9491
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED2
+Encoding: 11986 11986 9492
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED3
+Encoding: 11987 11987 9493
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED4
+Encoding: 11988 11988 9494
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED5
+Encoding: 11989 11989 9495
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED6
+Encoding: 11990 11990 9496
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED7
+Encoding: 11991 11991 9497
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED8
+Encoding: 11992 11992 9498
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2ED9
+Encoding: 11993 11993 9499
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EDA
+Encoding: 11994 11994 9500
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EDB
+Encoding: 11995 11995 9501
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EDC
+Encoding: 11996 11996 9502
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EDD
+Encoding: 11997 11997 9503
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EDE
+Encoding: 11998 11998 9504
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EDF
+Encoding: 11999 11999 9505
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE0
+Encoding: 12000 12000 9506
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE1
+Encoding: 12001 12001 9507
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE2
+Encoding: 12002 12002 9508
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE3
+Encoding: 12003 12003 9509
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE4
+Encoding: 12004 12004 9510
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE5
+Encoding: 12005 12005 9511
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE6
+Encoding: 12006 12006 9512
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE7
+Encoding: 12007 12007 9513
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE8
+Encoding: 12008 12008 9514
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EE9
+Encoding: 12009 12009 9515
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EEA
+Encoding: 12010 12010 9516
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EEB
+Encoding: 12011 12011 9517
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EEC
+Encoding: 12012 12012 9518
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EED
+Encoding: 12013 12013 9519
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EEE
+Encoding: 12014 12014 9520
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EEF
+Encoding: 12015 12015 9521
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EF0
+Encoding: 12016 12016 9522
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EF1
+Encoding: 12017 12017 9523
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EF2
+Encoding: 12018 12018 9524
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni2EF3
+Encoding: 12019 12019 9525
+Width: 1890
+Flags: HW
+LayerCount: 2
+EndChar
 EndChars
-BitmapFont: 13 9411 10 3 1
+BitmapFont: 13 9528 10 3 1
 BDFStartProperties: 42
 FONT 1 "-una-CozetteUCSUR-Medium-R-Normal--13-120-75-75-M-60-ISO10646-1"
 COMMENT 0 "(c) 2020-2026 Una Ada <una@xn--z7x.dev>, Samhain <samhain@moonwit.ch> & contributors <https://github.com/the-moonwitch/Cozette/contributors>"
@@ -83107,7 +83912,8 @@ BDFChar: 3058 65439 6 -1 1 8 10
 BDFChar: 3059 65377 6 1 4 0 3
 @$$IX
 BDFChar: 3060 19975 12 1 11 -1 9
-s54Fg&-*ff&3pdl+@%&7+@&1WK7Eq%
+s53kWz!!!!1zz!!!Q1zz!$AuVzz&3p3qz!!!!15QCcaz!!"-,zz!$FN,zz+@#o,z!!!!a5QCca
+z!!%Y%zzz
 BDFChar: 3061 20013 12 2 10 -1 9
 #QP,1s+#oULk(;3s+#oU#QP,1#QOi)
 BDFChar: 3062 20154 12 1 11 -1 9
@@ -95781,7 +96587,7 @@ i.(e-
 BDFChar: 9396 3661 0 -3 -1 7 9
 5bL@B
 BDFChar: 9397 3662 0 -2 -1 7 9
-5QH<75QCca
+5_)*"
 BDFChar: 9398 3663 6 1 5 0 6
 E/9=KLkp!M
 BDFChar: 9399 3664 6 1 5 0 5
@@ -95808,6 +96614,240 @@ BDFChar: 9409 3674 6 1 5 0 5
 W2OAX-n#&q
 BDFChar: 9410 3675 12 1 11 0 5
 DubdrX2(4_Jq/4K
+BDFChar: -1 20057 12 0 0 0 0
+z
+BDFChar: 9411 11904 12 4 8 2 7
+^b?&00F.XY
+BDFChar: 9412 11905 12 1 11 -1 9
+!+8$A+93Ma+93Ma+93Ma5QF%LJ,fQL
+BDFChar: 9413 11906 12 1 11 6 8
+s53l"!'gMa
+BDFChar: 9414 11907 12 2 10 -1 9
+J,k*"J,k*"J,k*"J,k*"J:N0#It.M!
+BDFChar: 9415 11908 12 1 11 -1 9
+rr<'"!<<-#!<<-#!<<-#!2'=b!'gMa
+BDFChar: 9416 11909 12 1 4 -1 9
+&.fs,@%\Vb+<Vd,
+BDFChar: 9417 11910 12 1 10 -1 9
+5JSC,+@%&7+@%&7+@%&75X7S"J\V6c
+BDFChar: 9418 11911 12 1 11 -1 9
+5Cal,+FkSb+FkSb+FkSb5bLB8J3X)7
+BDFChar: 9419 11912 12 1 9 5 9
+&-*f&+Fl`XJcGcN
+BDFChar: 9420 11913 12 8 11 -1 9
+&<N!8OH>Qc&.id\
+BDFChar: 9421 11914 12 5 9 -1 9
+J:N0#JG=YFJ:N.M
+BDFChar: 9422 11915 12 2 11 -1 9
+s+#WMJ:N0#J:NE*J,k*"J3\WMJ%u$a
+BDFChar: 9423 11916 12 2 10 6 9
+#QT[28H9"r
+BDFChar: 9424 11917 12 1 11 6 9
+&0QcO6pMlF
+BDFChar: 9425 11918 12 1 11 -1 9
+s54Ih&HECC&HECC&HEsS+Ws&nJ`$M.
+BDFChar: 9426 11919 12 1 11 -1 9
+&HEr(5X9iB&HECC&HECC&Ki5>_;G:n
+BDFChar: 9427 11920 12 1 11 -1 9
+#QP,1#QXn_#QP23&c`OE+s92pK>7He
+BDFChar: 9428 11921 12 1 11 -1 9
+&HEr(5X9iB*rllQ&HECC&Ki5>_;G:n
+BDFChar: 9429 11922 12 2 11 -1 9
+s+#WMJ:N0#J:RZMJ,k*"J3\WMJ%u$a
+BDFChar: 9430 11923 12 1 11 -1 9
+"98]-&-*jR63-o`#_3IO+@&;er#bt>
+BDFChar: 9431 11924 12 1 11 -1 9
+#QP,1+2AFQ+FkSb5lcB7!WW9%s53kW
+BDFChar: 9432 11925 12 2 10 -1 9
+rr<'"!<<-#!<@V"!<<-#!<<-#s*t(L
+BDFChar: 9433 11926 12 1 6 -1 9
+&.hrCO:Vs7&.fBQ
+BDFChar: 9434 11927 12 1 11 -1 5
+#QP,18jGrjM'*'((]XO9
+BDFChar: 9435 11928 12 1 5 -1 9
++<^G%+?8:%+<]SB
+BDFChar: 9436 11929 12 3 9 -1 9
++<Wj9KHqro&1GNu
+BDFChar: -1 11930 12 0 0 0 0
+z
+BDFChar: 9437 11931 12 1 11 -1 9
+J%u0e6i_l?s54._$31\=&g/A@_;G:n
+BDFChar: 9438 11932 12 2 10 5 9
+s+#WM^4:`a^461`
+BDFChar: 9439 11933 12 1 5 -1 9
+pkXb$Lkth^LkqDu
+BDFChar: 9440 11934 12 1 11 -1 9
+"98\b"99,9+2B!a^jliD!rrN*GQ7^D
+BDFChar: 9441 11935 12 1 11 -1 9
+5Cb/4,_."fs55;U7"@OQJ%u&7!rr<$
+BDFChar: 9442 11936 12 1 11 -1 9
+J&"<75X9h76i]UTJ)EWn5lb#[i'78B
+BDFChar: 9443 11937 12 1 3 -1 9
+5Tg&W5QCd,+@&0l
+BDFChar: 9444 11938 12 1 11 -1 9
+"98Q)6pN#J'`\I='S%Go`#o0_(]XO9
+BDFChar: 9445 11939 12 1 11 -1 1
+;F!erM')cu
+BDFChar: 9446 11940 12 2 10 6 9
+"+^<"OFTn&
+BDFChar: 9447 11941 12 2 10 6 9
+"+^=M8H=Qs
+BDFChar: 9448 11942 12 4 7 -1 9
+&.jq"&.gNlO:Vs'
+BDFChar: 9449 11943 12 1 11 5 9
+,QL'E6i[>is53kW
+BDFChar: 9450 11944 12 1 4 -1 9
+OAI'-O>'Lm&.i4L
+BDFChar: 9451 11945 12 1 5 0 8
+p`L\%p`L\=huE`W
+BDFChar: 9452 11946 12 1 6 0 9
+HjC8p:g?gn>i5S^
+BDFChar: 9453 11947 12 1 11 6 9
+s59"^OWa\^
+BDFChar: 9454 11948 12 1 6 -1 9
+2un=;<)cgrO:Vs'
+BDFChar: 9455 11949 12 1 5 -1 9
+5ToP-&27dj+<Vd,
+BDFChar: 9456 11950 12 1 11 7 9
+63)AjP^i`6
+BDFChar: 9457 11951 12 1 5 -1 9
++@)%H5`k10W2QWp
+BDFChar: 9458 11952 12 1 4 0 9
++@)%H5`jn(&E!Ng
+BDFChar: 9459 11953 12 1 11 6 9
+s5:/TNZbU"
+BDFChar: 9460 11954 12 1 11 6 9
+s59"^OWa\^
+BDFChar: 9461 11955 12 1 11 5 9
+s58DM&HEsS^u,1m
+BDFChar: 9462 11956 12 1 11 -1 9
+s59"^OWY59&HECC&HEsS+Ws&nJD^D-
+BDFChar: 9463 11957 12 1 11 1 7
+s59"^OW]c/OW]c/OWXW(
+BDFChar: 9464 11958 12 1 11 0 9
++Fk%(J%u0e5Ca">s54Fg+991W
+BDFChar: 9465 11959 12 1 11 3 9
++Fk%(J%u0e5C`k:s53kW
+BDFChar: 9466 11960 12 1 11 -1 9
+&HHgd&HDe2s54"["9:Z:"98Q)"98E%
+BDFChar: 9467 11961 12 1 11 2 9
+#XEl)#_33]s53qY$iobs
+BDFChar: 9468 11962 12 1 11 -1 9
+"9<qe"@3"F"@.IP"98Q)"98Q)"98E%
+BDFChar: 9469 11963 12 1 11 2 9
+"9<qe"@3"F"@.IP"9AJ[
+BDFChar: 9470 11964 12 1 5 -1 9
+GXtA==@cP-84]*J
+BDFChar: 9471 11965 12 1 11 -1 9
+#QQOY_r-%fJ0=aIJ09@bJ0=aIJ04gl
+BDFChar: 9472 11966 12 1 11 7 9
+&HMjh&HDe2
+BDFChar: 9473 11967 12 1 11 7 9
+&HM^d&HDe2
+BDFChar: 9474 11968 12 1 11 7 9
+&HM@Z&HDe2
+BDFChar: 9475 11969 12 1 11 -1 9
+#ClpWJ)E^;7fZdZ7t<i):On7oYi#K]
+BDFChar: 9476 11970 12 1 5 -1 9
+5ToP-&1DLr+<Vd,
+BDFChar: 9477 11971 12 1 11 5 9
+s54Ihs59"^s53kW
+BDFChar: 9478 11972 12 1 11 -1 9
+s544as58bWMBJ')OeA?iJ0=mMJ04gl
+BDFChar: 9479 11973 12 1 11 -1 9
+J&"<75X7_&6pO.*6pM"X$6V)H_nZ6P
+BDFChar: 9480 11974 12 1 10 -1 9
++94V+63+d96pQ7;6pQ7;6pQDjJA;-b
+BDFChar: 9481 11975 12 1 10 -1 9
++94V+63+d96pO@0FhgU7EPR)iJA;-b
+BDFChar: 9482 11976 12 1 5 -1 9
+5Tg%,i#j-b-nlbD
+BDFChar: 9483 11977 12 1 11 -1 9
+J&"<75X7_&6pO.*6pM"X$32f2^gI-B
+BDFChar: 9484 11978 12 1 6 -1 9
+HpgAM&5ZV.:gDoY
+BDFChar: 9485 11979 12 1 11 -1 9
+#QXn_&-*sU6i__P"98Q)s54"["98E%
+BDFChar: 9486 11980 12 1 11 -1 9
+J,hh7!!'e75QF%L5QF%L5QIGWTAT\L
+BDFChar: 9487 11981 12 1 11 -1 9
+J,hh7!!%NL5QCca^]6V"5QIGWTAT\L
+BDFChar: 9488 11982 12 1 11 -1 9
+J,hh7!!'e75QF%LJ,hh75QIGWTAT\L
+BDFChar: 9489 11983 12 8 11 -1 9
+n;ra)TTG8nJ:N.M
+BDFChar: 9490 11984 12 1 5 -1 9
+5^7g(+<^G%-nlbD
+BDFChar: 9491 11985 12 1 11 -1 9
+5JSBA5CajV5CajVs55.f,(M*B0YdYg
+BDFChar: 9492 11986 12 1 11 -1 9
+5JSBA5CajV5CajVs54._&HEr(Im<u6
+BDFChar: 9493 11987 12 1 10 -1 9
++TN\d/-%@(+9;GW-ibLm+oj%l0YdYg
+BDFChar: 9494 11988 12 2 10 -1 9
+T7B1W!.]TMJ:N0#J:N0#J:N0#K)blO
+BDFChar: 9495 11989 12 2 10 -1 9
+#QPD9rr@TMrr@TMs+#WMJ:RZMJ:IV"
+BDFChar: 9496 11990 12 1 4 -1 9
+n;ra)TTG8nJ:N.M
+BDFChar: 9497 11991 12 1 11 4 9
+J%u0es59]GT-,D0
+BDFChar: 9498 11992 12 1 11 -1 9
+"9<qe"9<qe"9AJ[+Fl\,+Fl\,+FjFl
+BDFChar: 9499 11993 12 1 11 -1 9
+"98Q)s54"[J%u0es54#&"<[i_"98E%
+BDFChar: 9500 11994 12 1 11 -1 9
+s54"[J&"<76pO.*6pO:.$32f2^gI-B
+BDFChar: 9501 11995 12 1 11 -1 9
+J&"<75sS:48jGd06pO@0;*[BSJ04gl
+BDFChar: 9502 11996 12 1 11 -1 9
+rr<'B!C-[9!C-Z.!<<-#!2'=b!'gMa
+BDFChar: 9503 11997 12 1 11 -1 9
+%KJ56`*bf[+Fl\,+Fl\L,![T-0OOk\
+BDFChar: 9504 11998 12 1 4 -1 9
+@#uN#ORSA$JFJ'h
+BDFChar: 9505 11999 12 1 4 -1 9
+@#uN#ORSA$J=t6h
+BDFChar: 9506 12000 12 1 5 -1 9
+5^8(r+<VdL-nlbD
+BDFChar: 9507 12001 12 1 11 -1 9
+,_/Gd,_,jps54"[J&"<7J&"<7J%u$a
+BDFChar: 9508 12002 12 1 11 -1 9
+It.NL+FkSb+Fl]7!$D7aru_:a!Pe[8
+BDFChar: 9509 12003 12 1 11 -1 9
+5Cal,4Fe]-s59QC5Cal,5Cal,+b0Om
+BDFChar: 9510 12004 12 1 11 -1 9
+#QT@i6pQ7;6pQ7;'S$o`'u2(;_r(Lp
+BDFChar: 9511 12005 12 1 11 -1 9
++94V+63+d96pQ7;6pO.*J%u$as53kW
+BDFChar: 9512 12006 12 1 11 -1 9
+#QR)>+Fkkj-%I*<5MuMaru_:a!Pe[8
+BDFChar: 9513 12007 12 2 11 -1 9
+#QPCN#QXmTU4AJYLk(_?U4E8oJ:IV"
+BDFChar: 9514 12008 12 1 11 -1 9
+"9<qe"9<qe"9AJ[#QPs^E.AH!nDF9H
+BDFChar: 9515 12009 12 1 11 -1 9
+&HI<r&HMjh"9<qe6pQ7;6pQ7;^gI-B
+BDFChar: 9516 12010 12 2 11 -1 9
+IfMb7IfK`Ss+#oUs+#oUs*tA?#J^<>
+BDFChar: 9517 12011 12 1 11 -1 9
+"9AJ[&HE:@0nA3?5Cal,5Cal,5_&h7
+BDFChar: 9518 12012 12 1 11 -1 9
+"9AJ[&HE:@0n@&I+FkSb+FkSb5_&h7
+BDFChar: 9519 12013 12 1 11 -1 9
+"99gb,QRl&!!$"a:-a<E<Bt*1J%u$a
+BDFChar: 9520 12014 12 1 11 -1 9
+"99gb,QK(is53kW6pO.*8jH6=J%u$a
+BDFChar: 9521 12015 12 1 11 -1 9
+"9<qe+Fk%(s56:1J&"H;J%u10"5j.Z
+BDFChar: 9522 12016 12 1 11 -1 9
+#lk6]#QXn_$31Du&qCVq-6QJ7K>7He
+BDFChar: 9523 12017 12 1 11 -1 9
+#QT@i5X9\3l2W?MqEQPrqnO[(kMQ=?
+BDFChar: 9524 12018 12 2 11 -1 9
+IK5$$IfN%?s+#oUs+#oUs*tA?#J^<>
+BDFChar: 9525 12019 12 1 11 -1 9
++94V+63+d96pQ7;6pO.*J%u10"5j.Z
 BDFRefChar: 1607 1552 0 0 N
 BDFRefChar: 1608 1551 0 0 N
 BDFRefChar: 1609 1549 0 0 N
