@@ -32,7 +32,8 @@ A full character map is available at [猫.dev].
   - [x] `U+02B0..U+02FF` Spacing Modifier Letters
   - [x] `U+0300..U+036F` Combining Diacritical Marks
   - [x] `U+0370..U+03FF` Greek and Coptic
-  - [x] `U+0400..U+04FF` Greek and Coptic
+  - [x] `U+0400..U+04FF` Cyrillic
+  - [x] `U+0500..U+052F` Cyrillic Supplement
   - [x] `U+0530..U+058F` Armenian
   - [x] `U+0590..U+05FF` Hebrew
   - [ ] `U+0600..U+06FF` Arabic
@@ -55,12 +56,12 @@ A full character map is available at [猫.dev].
   - [ ] `U+0C80..U+0CFF` Kannada
   - [ ] `U+0D00..U+0D7F` Malayalam
   - [ ] `U+0D80..U+0DFF` Sinhala
-  - [ ] `U+0E00..U+0E7F` Thai
+  - [x] `U+0E00..U+0E7F` Thai
   - [ ] `U+0E80..U+0EFF` Lao
   - [ ] `U+0F00..U+0FFF` Tibetan
   - [ ] `U+1000..U+109F` Myanmar
   - [x] `U+10A0..U+10FF` Georgian
-  - [ ] `U+1100..U+11FF` Hangul Jamo
+  - [x] `U+1100..U+11FF` Hangul Jamo
   - [ ] `U+1200..U+137F` Ethiopic
   - [ ] `U+1380..U+139F` Ethiopic Supplement
   - [x] `U+13A0..U+13FF` Cherokee
@@ -120,7 +121,7 @@ A full character map is available at [猫.dev].
   - [ ] `U+2D80..U+2DDF` Ethiopic Extended
   - [ ] `U+2DE0..U+2DFF` Cyrillic Extended-A
   - [ ] `U+2E00..U+2E7F` Supplemental Punctuation
-  - [ ] `U+2E80..U+2EFF` CJK Radicals Supplement
+  - [x] `U+2E80..U+2EFF` CJK Radicals Supplement
   - [ ] `U+2F00..U+2FDF` Kangxi Radicals
   - [ ] `U+2FE0..U+2FEF` Unassigned
   - [ ] `U+2FF0..U+2FFF` Ideographic Description Characters
