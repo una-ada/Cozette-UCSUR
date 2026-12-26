@@ -21,7 +21,7 @@ OS2Version: 1
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: -2082812035
-ModificationTime: 1797923263
+ModificationTime: 1798305362
 PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
@@ -119,11 +119,11 @@ DisplaySize: 13
 AntiAlias: 1
 FitToEm: 0
 WidthSeparation: 307
-WinInfo: 4416 16 13
+WinInfo: 4688 16 14
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 524288 262144 174762 0 -1048576 174762 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-BeginChars: 1114112 9782
+BeginChars: 1114112 10140
 
 StartChar: uni0000
 Encoding: 0 0 0
@@ -79534,8 +79534,2514 @@ Width: 1890
 Flags: HW
 LayerCount: 2
 EndChar
+
+StartChar: uni1200
+Encoding: 4608 4608 9782
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1201
+Encoding: 4609 4609 9783
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1202
+Encoding: 4610 4610 9784
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1203
+Encoding: 4611 4611 9785
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1204
+Encoding: 4612 4612 9786
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1205
+Encoding: 4613 4613 9787
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1206
+Encoding: 4614 4614 9788
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1207
+Encoding: 4615 4615 9789
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1208
+Encoding: 4616 4616 9790
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1209
+Encoding: 4617 4617 9791
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni120A
+Encoding: 4618 4618 9792
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni120B
+Encoding: 4619 4619 9793
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni120C
+Encoding: 4620 4620 9794
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni120D
+Encoding: 4621 4621 9795
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni120E
+Encoding: 4622 4622 9796
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni120F
+Encoding: 4623 4623 9797
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1210
+Encoding: 4624 4624 9798
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1211
+Encoding: 4625 4625 9799
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1212
+Encoding: 4626 4626 9800
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1213
+Encoding: 4627 4627 9801
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1214
+Encoding: 4628 4628 9802
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1215
+Encoding: 4629 4629 9803
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1216
+Encoding: 4630 4630 9804
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1217
+Encoding: 4631 4631 9805
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1218
+Encoding: 4632 4632 9806
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1219
+Encoding: 4633 4633 9807
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni121A
+Encoding: 4634 4634 9808
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni121B
+Encoding: 4635 4635 9809
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni121C
+Encoding: 4636 4636 9810
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni121D
+Encoding: 4637 4637 9811
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni121E
+Encoding: 4638 4638 9812
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni121F
+Encoding: 4639 4639 9813
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1220
+Encoding: 4640 4640 9814
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1221
+Encoding: 4641 4641 9815
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1222
+Encoding: 4642 4642 9816
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1223
+Encoding: 4643 4643 9817
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1224
+Encoding: 4644 4644 9818
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1225
+Encoding: 4645 4645 9819
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1226
+Encoding: 4646 4646 9820
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1227
+Encoding: 4647 4647 9821
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1228
+Encoding: 4648 4648 9822
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1229
+Encoding: 4649 4649 9823
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni122A
+Encoding: 4650 4650 9824
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni122B
+Encoding: 4651 4651 9825
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni122C
+Encoding: 4652 4652 9826
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni122D
+Encoding: 4653 4653 9827
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni122E
+Encoding: 4654 4654 9828
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni122F
+Encoding: 4655 4655 9829
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1230
+Encoding: 4656 4656 9830
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1231
+Encoding: 4657 4657 9831
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1232
+Encoding: 4658 4658 9832
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1233
+Encoding: 4659 4659 9833
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1234
+Encoding: 4660 4660 9834
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1235
+Encoding: 4661 4661 9835
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1236
+Encoding: 4662 4662 9836
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1237
+Encoding: 4663 4663 9837
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1238
+Encoding: 4664 4664 9838
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1239
+Encoding: 4665 4665 9839
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni123A
+Encoding: 4666 4666 9840
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni123B
+Encoding: 4667 4667 9841
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni123C
+Encoding: 4668 4668 9842
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni123D
+Encoding: 4669 4669 9843
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni123E
+Encoding: 4670 4670 9844
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni123F
+Encoding: 4671 4671 9845
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1240
+Encoding: 4672 4672 9846
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1241
+Encoding: 4673 4673 9847
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1242
+Encoding: 4674 4674 9848
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1243
+Encoding: 4675 4675 9849
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1244
+Encoding: 4676 4676 9850
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1245
+Encoding: 4677 4677 9851
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1246
+Encoding: 4678 4678 9852
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1247
+Encoding: 4679 4679 9853
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1248
+Encoding: 4680 4680 9854
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni124A
+Encoding: 4682 4682 9855
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni124B
+Encoding: 4683 4683 9856
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni124C
+Encoding: 4684 4684 9857
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni124D
+Encoding: 4685 4685 9858
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni125A
+Encoding: 4698 4698 9859
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni125B
+Encoding: 4699 4699 9860
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni125C
+Encoding: 4700 4700 9861
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni125D
+Encoding: 4701 4701 9862
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1258
+Encoding: 4696 4696 9863
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1250
+Encoding: 4688 4688 9864
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1251
+Encoding: 4689 4689 9865
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1252
+Encoding: 4690 4690 9866
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1253
+Encoding: 4691 4691 9867
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1254
+Encoding: 4692 4692 9868
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1255
+Encoding: 4693 4693 9869
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1256
+Encoding: 4694 4694 9870
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1260
+Encoding: 4704 4704 9871
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1261
+Encoding: 4705 4705 9872
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1262
+Encoding: 4706 4706 9873
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1263
+Encoding: 4707 4707 9874
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1264
+Encoding: 4708 4708 9875
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1265
+Encoding: 4709 4709 9876
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1266
+Encoding: 4710 4710 9877
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1267
+Encoding: 4711 4711 9878
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1268
+Encoding: 4712 4712 9879
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1269
+Encoding: 4713 4713 9880
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni126A
+Encoding: 4714 4714 9881
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni126B
+Encoding: 4715 4715 9882
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni126C
+Encoding: 4716 4716 9883
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni126D
+Encoding: 4717 4717 9884
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni126E
+Encoding: 4718 4718 9885
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni126F
+Encoding: 4719 4719 9886
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1270
+Encoding: 4720 4720 9887
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1271
+Encoding: 4721 4721 9888
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1272
+Encoding: 4722 4722 9889
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1273
+Encoding: 4723 4723 9890
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1274
+Encoding: 4724 4724 9891
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1275
+Encoding: 4725 4725 9892
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1276
+Encoding: 4726 4726 9893
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1277
+Encoding: 4727 4727 9894
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1278
+Encoding: 4728 4728 9895
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1279
+Encoding: 4729 4729 9896
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni127A
+Encoding: 4730 4730 9897
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni127B
+Encoding: 4731 4731 9898
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni127C
+Encoding: 4732 4732 9899
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni127D
+Encoding: 4733 4733 9900
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni127E
+Encoding: 4734 4734 9901
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni127F
+Encoding: 4735 4735 9902
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1280
+Encoding: 4736 4736 9903
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1281
+Encoding: 4737 4737 9904
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1282
+Encoding: 4738 4738 9905
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1283
+Encoding: 4739 4739 9906
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1284
+Encoding: 4740 4740 9907
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1285
+Encoding: 4741 4741 9908
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1286
+Encoding: 4742 4742 9909
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1287
+Encoding: 4743 4743 9910
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1288
+Encoding: 4744 4744 9911
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni128A
+Encoding: 4746 4746 9912
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni128B
+Encoding: 4747 4747 9913
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni128C
+Encoding: 4748 4748 9914
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni128D
+Encoding: 4749 4749 9915
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1290
+Encoding: 4752 4752 9916
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1291
+Encoding: 4753 4753 9917
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1292
+Encoding: 4754 4754 9918
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1293
+Encoding: 4755 4755 9919
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1294
+Encoding: 4756 4756 9920
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1295
+Encoding: 4757 4757 9921
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1296
+Encoding: 4758 4758 9922
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1297
+Encoding: 4759 4759 9923
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1298
+Encoding: 4760 4760 9924
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1299
+Encoding: 4761 4761 9925
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni129A
+Encoding: 4762 4762 9926
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni129B
+Encoding: 4763 4763 9927
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni129C
+Encoding: 4764 4764 9928
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni129D
+Encoding: 4765 4765 9929
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni129E
+Encoding: 4766 4766 9930
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni129F
+Encoding: 4767 4767 9931
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A0
+Encoding: 4768 4768 9932
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A1
+Encoding: 4769 4769 9933
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A2
+Encoding: 4770 4770 9934
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A3
+Encoding: 4771 4771 9935
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A4
+Encoding: 4772 4772 9936
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A5
+Encoding: 4773 4773 9937
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A6
+Encoding: 4774 4774 9938
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A7
+Encoding: 4775 4775 9939
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A8
+Encoding: 4776 4776 9940
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12A9
+Encoding: 4777 4777 9941
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12AA
+Encoding: 4778 4778 9942
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12AB
+Encoding: 4779 4779 9943
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12AC
+Encoding: 4780 4780 9944
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12AD
+Encoding: 4781 4781 9945
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12AE
+Encoding: 4782 4782 9946
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12AF
+Encoding: 4783 4783 9947
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B0
+Encoding: 4784 4784 9948
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B2
+Encoding: 4786 4786 9949
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B3
+Encoding: 4787 4787 9950
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B4
+Encoding: 4788 4788 9951
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B5
+Encoding: 4789 4789 9952
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B8
+Encoding: 4792 4792 9953
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12B9
+Encoding: 4793 4793 9954
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12BA
+Encoding: 4794 4794 9955
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12BB
+Encoding: 4795 4795 9956
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12BC
+Encoding: 4796 4796 9957
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12BD
+Encoding: 4797 4797 9958
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12BE
+Encoding: 4798 4798 9959
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C0
+Encoding: 4800 4800 9960
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C2
+Encoding: 4802 4802 9961
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C3
+Encoding: 4803 4803 9962
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C4
+Encoding: 4804 4804 9963
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C5
+Encoding: 4805 4805 9964
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C8
+Encoding: 4808 4808 9965
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12C9
+Encoding: 4809 4809 9966
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12CA
+Encoding: 4810 4810 9967
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12CB
+Encoding: 4811 4811 9968
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12CC
+Encoding: 4812 4812 9969
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12CD
+Encoding: 4813 4813 9970
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12CE
+Encoding: 4814 4814 9971
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12CF
+Encoding: 4815 4815 9972
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D0
+Encoding: 4816 4816 9973
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D1
+Encoding: 4817 4817 9974
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D2
+Encoding: 4818 4818 9975
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D3
+Encoding: 4819 4819 9976
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D4
+Encoding: 4820 4820 9977
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D5
+Encoding: 4821 4821 9978
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D6
+Encoding: 4822 4822 9979
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D8
+Encoding: 4824 4824 9980
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12D9
+Encoding: 4825 4825 9981
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12DA
+Encoding: 4826 4826 9982
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12DB
+Encoding: 4827 4827 9983
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12DC
+Encoding: 4828 4828 9984
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12DD
+Encoding: 4829 4829 9985
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12DE
+Encoding: 4830 4830 9986
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12DF
+Encoding: 4831 4831 9987
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E0
+Encoding: 4832 4832 9988
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E1
+Encoding: 4833 4833 9989
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E2
+Encoding: 4834 4834 9990
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E3
+Encoding: 4835 4835 9991
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E4
+Encoding: 4836 4836 9992
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E5
+Encoding: 4837 4837 9993
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E6
+Encoding: 4838 4838 9994
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E7
+Encoding: 4839 4839 9995
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E8
+Encoding: 4840 4840 9996
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12E9
+Encoding: 4841 4841 9997
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12EA
+Encoding: 4842 4842 9998
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12EB
+Encoding: 4843 4843 9999
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12EC
+Encoding: 4844 4844 10000
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12ED
+Encoding: 4845 4845 10001
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12EE
+Encoding: 4846 4846 10002
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12EF
+Encoding: 4847 4847 10003
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F0
+Encoding: 4848 4848 10004
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F1
+Encoding: 4849 4849 10005
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F2
+Encoding: 4850 4850 10006
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F3
+Encoding: 4851 4851 10007
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F4
+Encoding: 4852 4852 10008
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F5
+Encoding: 4853 4853 10009
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F6
+Encoding: 4854 4854 10010
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F7
+Encoding: 4855 4855 10011
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F8
+Encoding: 4856 4856 10012
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12F9
+Encoding: 4857 4857 10013
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12FA
+Encoding: 4858 4858 10014
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12FB
+Encoding: 4859 4859 10015
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12FC
+Encoding: 4860 4860 10016
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12FD
+Encoding: 4861 4861 10017
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12FE
+Encoding: 4862 4862 10018
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni12FF
+Encoding: 4863 4863 10019
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1300
+Encoding: 4864 4864 10020
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1301
+Encoding: 4865 4865 10021
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1302
+Encoding: 4866 4866 10022
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1303
+Encoding: 4867 4867 10023
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1304
+Encoding: 4868 4868 10024
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1305
+Encoding: 4869 4869 10025
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1306
+Encoding: 4870 4870 10026
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1307
+Encoding: 4871 4871 10027
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1308
+Encoding: 4872 4872 10028
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1309
+Encoding: 4873 4873 10029
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni130A
+Encoding: 4874 4874 10030
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni130B
+Encoding: 4875 4875 10031
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni130C
+Encoding: 4876 4876 10032
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni130D
+Encoding: 4877 4877 10033
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni130E
+Encoding: 4878 4878 10034
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni130F
+Encoding: 4879 4879 10035
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1310
+Encoding: 4880 4880 10036
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1312
+Encoding: 4882 4882 10037
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1313
+Encoding: 4883 4883 10038
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1314
+Encoding: 4884 4884 10039
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1315
+Encoding: 4885 4885 10040
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1318
+Encoding: 4888 4888 10041
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1319
+Encoding: 4889 4889 10042
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni131A
+Encoding: 4890 4890 10043
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni131B
+Encoding: 4891 4891 10044
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni131C
+Encoding: 4892 4892 10045
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni131D
+Encoding: 4893 4893 10046
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni131E
+Encoding: 4894 4894 10047
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni131F
+Encoding: 4895 4895 10048
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1320
+Encoding: 4896 4896 10049
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1321
+Encoding: 4897 4897 10050
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1322
+Encoding: 4898 4898 10051
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1323
+Encoding: 4899 4899 10052
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1324
+Encoding: 4900 4900 10053
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1325
+Encoding: 4901 4901 10054
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1326
+Encoding: 4902 4902 10055
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1327
+Encoding: 4903 4903 10056
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1328
+Encoding: 4904 4904 10057
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1329
+Encoding: 4905 4905 10058
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni132A
+Encoding: 4906 4906 10059
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni132B
+Encoding: 4907 4907 10060
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni132C
+Encoding: 4908 4908 10061
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni132D
+Encoding: 4909 4909 10062
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni132E
+Encoding: 4910 4910 10063
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni132F
+Encoding: 4911 4911 10064
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1330
+Encoding: 4912 4912 10065
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1331
+Encoding: 4913 4913 10066
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1332
+Encoding: 4914 4914 10067
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1333
+Encoding: 4915 4915 10068
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1334
+Encoding: 4916 4916 10069
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1335
+Encoding: 4917 4917 10070
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1336
+Encoding: 4918 4918 10071
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1337
+Encoding: 4919 4919 10072
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1338
+Encoding: 4920 4920 10073
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1339
+Encoding: 4921 4921 10074
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni133A
+Encoding: 4922 4922 10075
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni133B
+Encoding: 4923 4923 10076
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni133C
+Encoding: 4924 4924 10077
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni133D
+Encoding: 4925 4925 10078
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni133E
+Encoding: 4926 4926 10079
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni133F
+Encoding: 4927 4927 10080
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1340
+Encoding: 4928 4928 10081
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1341
+Encoding: 4929 4929 10082
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1342
+Encoding: 4930 4930 10083
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1343
+Encoding: 4931 4931 10084
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1344
+Encoding: 4932 4932 10085
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1345
+Encoding: 4933 4933 10086
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1346
+Encoding: 4934 4934 10087
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1347
+Encoding: 4935 4935 10088
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1348
+Encoding: 4936 4936 10089
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1349
+Encoding: 4937 4937 10090
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni134A
+Encoding: 4938 4938 10091
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni134B
+Encoding: 4939 4939 10092
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni134C
+Encoding: 4940 4940 10093
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni134D
+Encoding: 4941 4941 10094
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni134E
+Encoding: 4942 4942 10095
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni134F
+Encoding: 4943 4943 10096
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1350
+Encoding: 4944 4944 10097
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1351
+Encoding: 4945 4945 10098
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1352
+Encoding: 4946 4946 10099
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1353
+Encoding: 4947 4947 10100
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1354
+Encoding: 4948 4948 10101
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1355
+Encoding: 4949 4949 10102
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1356
+Encoding: 4950 4950 10103
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1357
+Encoding: 4951 4951 10104
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1358
+Encoding: 4952 4952 10105
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1359
+Encoding: 4953 4953 10106
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni135A
+Encoding: 4954 4954 10107
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni135D
+Encoding: 4957 4957 10108
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni135E
+Encoding: 4958 4958 10109
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni135F
+Encoding: 4959 4959 10110
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1360
+Encoding: 4960 4960 10111
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1361
+Encoding: 4961 4961 10112
+Width: 1024
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1362
+Encoding: 4962 4962 10113
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1363
+Encoding: 4963 4963 10114
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1364
+Encoding: 4964 4964 10115
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1365
+Encoding: 4965 4965 10116
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1366
+Encoding: 4966 4966 10117
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1367
+Encoding: 4967 4967 10118
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1368
+Encoding: 4968 4968 10119
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1369
+Encoding: 4969 4969 10120
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni136A
+Encoding: 4970 4970 10121
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni136B
+Encoding: 4971 4971 10122
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni136C
+Encoding: 4972 4972 10123
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni136D
+Encoding: 4973 4973 10124
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni136E
+Encoding: 4974 4974 10125
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni136F
+Encoding: 4975 4975 10126
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1370
+Encoding: 4976 4976 10127
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1371
+Encoding: 4977 4977 10128
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1372
+Encoding: 4978 4978 10129
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1373
+Encoding: 4979 4979 10130
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1374
+Encoding: 4980 4980 10131
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1375
+Encoding: 4981 4981 10132
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1376
+Encoding: 4982 4982 10133
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1377
+Encoding: 4983 4983 10134
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1378
+Encoding: 4984 4984 10135
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1379
+Encoding: 4985 4985 10136
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni137A
+Encoding: 4986 4986 10137
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni137B
+Encoding: 4987 4987 10138
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni137C
+Encoding: 4988 4988 10139
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
 EndChars
-BitmapFont: 13 9784 10 3 1
+BitmapFont: 13 10143 10 3 1
 BDFStartProperties: 42
 FONT 1 "-una-CozetteUCSUR-Medium-R-Normal--13-120-75-75-M-60-ISO10646-1"
 COMMENT 0 "(c) 2020-2026 Una Ada <una@xn--z7x.dev>, Samhain <samhain@moonwit.ch> & contributors <https://github.com/the-moonwitch/Cozette/contributors>"
@@ -99148,8 +101654,726 @@ BDFChar: 9779 4605 12 2 10 -1 2
 pOEg*(P!'I
 BDFChar: 9780 4606 12 2 11 -1 3
 !W`89'S$mJ'*&"4
-BDFChar: 9781 4607 12 1 11 -1 9
-zzz!!#=c63'=PHb]U]
+BDFChar: 9781 4607 12 2 10 -1 2
+KE-Z*KE1as
+BDFChar: 9782 4608 6 1 5 0 7
+LkpkCLkpk+
+BDFChar: 9783 4609 8 1 7 0 7
+OH?&qOH>Q3
+BDFChar: 9784 4610 8 1 7 -1 7
+Lkpk3#RC\G!WW3#
+BDFChar: 9785 4611 6 1 5 0 7
+Lkpk3#RC\A
+BDFChar: 9786 4612 8 1 7 -1 7
+Lkpk3#RChG"98E%
+BDFChar: 9787 4613 6 1 5 0 7
+LknTXLkpk+
+BDFChar: 9788 4614 8 1 7 0 8
+"H&.oLkpkCDu]k<
+BDFChar: 9789 4615 10 1 9 0 8
+!<=<o,66^'U&ZA;+oiee)uos=
+BDFChar: 9790 4616 6 1 5 0 7
+#RG[2LkpkC
+BDFChar: 9791 4617 6 1 5 0 7
+#RG[2LkpkC
+BDFChar: 9792 4618 8 1 7 -1 7
+#RG[2LkpkI!WW3#
+BDFChar: 9793 4619 6 1 5 0 7
+#RG[2Lkl<B
+BDFChar: 9794 4620 8 1 7 -1 7
+#RG[2Lkq"I"98E%
+BDFChar: 9795 4621 6 1 5 -2 7
+#RG[2Lkpl.TKiJW
+BDFChar: 9796 4622 10 1 9 0 7
+#QP,1GQ<d)ML^N`L]E52
+BDFChar: 9797 4623 8 1 7 -1 7
+#RG[2Lkl=#+ohTC
+BDFChar: 9798 4624 6 1 5 0 7
++<VeGW2QYn
+BDFChar: 9799 4625 8 1 7 0 7
++<VeGW33/!
+BDFChar: 9800 4626 8 1 7 -1 7
++<VeGW2QYt!WW3#
+BDFChar: 9801 4627 6 1 5 0 7
++<VeGW2Kt-
+BDFChar: 9802 4628 8 1 7 0 7
++<VeGW3!"p
+BDFChar: 9803 4629 6 1 5 0 8
+JD_OmE2]_6VuQet
+BDFChar: 9804 4630 6 1 5 0 7
++<VeGW2P5s
+BDFChar: 9805 4631 8 1 7 -1 7
++<VeGW2Ktc+ohTC
+BDFChar: 9806 4632 8 1 7 2 6
+I&a3H6i[2e
+BDFChar: 9807 4633 10 1 9 2 6
+HiU/HX+74#6i[2e
+BDFChar: 9808 4634 10 1 9 -1 6
+HiU/HWW9%!7K<Ji"+UB%
+BDFChar: 9809 4635 8 1 7 0 6
+I&a3H7KNVk
+BDFChar: 9810 4636 10 1 9 -1 6
+HiU/HWW9%!7K<Mj!e::O
+BDFChar: 9811 4637 8 1 7 0 6
+I&a3HA0AYf
+BDFChar: 9812 4638 8 1 7 0 7
+I&a3HA0<!;
+BDFChar: 9813 4639 10 1 9 -1 6
+HiU/HWW9%!7K<Ji%tFq9
+BDFChar: 9814 4640 6 1 5 2 6
+W2QYnDu]k<
+BDFChar: 9815 4641 8 1 7 2 6
+W2Ql!Du]k<
+BDFChar: 9816 4642 8 1 7 -1 6
+W2QYnGR+c\
+BDFChar: 9817 4643 6 1 5 0 6
+W2QYnGR+QT
+BDFChar: 9818 4644 8 1 7 0 6
+W2QYnHjTuV
+BDFChar: 9819 4645 6 1 5 0 6
+W2QYnn:6#h
+BDFChar: 9820 4646 6 1 5 0 6
+W2QYnE$2pr
+BDFChar: 9821 4647 8 1 7 -1 6
+W2QYnGR-JW
+BDFChar: 9822 4648 6 1 5 -1 7
+&.fsLJ:N1F#QOi)
+BDFChar: 9823 4649 6 1 5 0 7
++@(I-p`L\%
+BDFChar: 9824 4650 6 1 5 0 7
+&.fsLJ:NIN
+BDFChar: 9825 4651 6 1 5 0 7
+&.fsLJ=*"f
+BDFChar: 9826 4652 6 1 5 0 7
+&.fsLJ<6`!
+BDFChar: 9827 4653 6 1 5 -1 7
+G^t<pJ:N1F#QOi)
+BDFChar: 9828 4654 6 1 5 -1 7
+E2\kKJ:N1F#QOi)
+BDFChar: 9829 4655 6 1 5 0 7
+M"i)85a\5&
+BDFChar: 9830 4656 6 1 5 0 7
++<YWZLkpkC
+BDFChar: 9831 4657 6 1 7 0 7
++<YWZNf&XK
+BDFChar: 9832 4658 8 1 7 -1 7
++<YWZLkpkI!WW3#
+BDFChar: 9833 4659 6 1 5 0 7
++<YWZLkl<B
+BDFChar: 9834 4660 8 1 7 -1 7
++<YWZLkq"I"98E%
+BDFChar: 9835 4661 6 1 5 0 7
+5Tk$%LkpkC
+BDFChar: 9836 4662 6 1 5 0 7
++<YWZLkpS3
+BDFChar: 9837 4663 8 1 7 -1 7
++<YWZLkl=#+ohTC
+BDFChar: 9838 4664 6 1 5 0 8
+M"i*3LkpkCL]@DT
+BDFChar: 9839 4665 8 1 7 0 8
+M"i*3LlR@KL]@DT
+BDFChar: 9840 4666 8 1 7 -1 8
+M"i*3LkpkCNWK1\
+BDFChar: 9841 4667 6 1 5 0 8
+M"i*3Lkpim#QOi)
+BDFChar: 9842 4668 6 1 7 -1 8
+M"i*3LkpkGM?EnZ
+BDFChar: 9843 4669 6 1 5 0 8
+ORPMSLkpkCL]@DT
+BDFChar: 9844 4670 6 1 5 0 8
+M"i*3Lkpk;J,fQL
+BDFChar: 9845 4671 8 1 7 -1 8
+M"i*3Lkpim4sBt,
+BDFChar: 9846 4672 6 1 5 0 7
++E49XE$-8G
+BDFChar: 9847 4673 6 1 5 0 7
++E48u+?1bl
+BDFChar: 9848 4674 6 1 5 -1 7
++E49XE$-8_#QOi)
+BDFChar: 9849 4675 6 1 5 -1 7
++E49XE$-:=J,fQL
+BDFChar: 9850 4676 6 1 5 -1 7
++E49XE$-h_&-)\1
+BDFChar: 9851 4677 6 1 5 0 8
+JD_PhW2OYX+92BA
+BDFChar: 9852 4678 6 1 5 0 8
++Aa2"W2OYX+92BA
+BDFChar: 9853 4679 6 1 5 -1 8
++Aa2"W2OYXi.(e-
+BDFChar: 9854 4680 6 1 7 0 7
++E48u+?V,!
+BDFChar: 9855 4682 10 1 9 0 7
++96E^XoPMQE.B&2+93Ma
+BDFChar: 9856 4683 6 1 5 -1 7
++E49XE$0+U#QOi)
+BDFChar: 9857 4684 6 1 5 -1 7
++E49XE%i^0J,fQL
+BDFChar: 9858 4685 10 1 9 0 7
++96E^WW95QE.B&2+93Ma
+BDFChar: 9859 4698 10 1 9 0 8
+L]I2M+96E^XoPMQE.B&2+92BA
+BDFChar: 9860 4699 6 1 5 -1 8
+M"i*3W,NkuL^3t\
+BDFChar: 9861 4700 6 1 5 -1 8
+M"i*3W,OF=n:1K=
+BDFChar: 9862 4701 10 1 9 0 8
+L]I2M+96E^WW95QE.B&2+92BA
+BDFChar: 9863 4696 6 1 7 0 8
+M"i*3W,OjK,QIfE
+BDFChar: 9864 4688 6 1 5 0 8
+M"i*3W2OYX+92BA
+BDFChar: 9865 4689 6 1 5 0 8
+M"i*3W,O^E+92BA
+BDFChar: 9866 4690 6 1 5 -1 8
+M"i*3W2OYX3!]Ka
+BDFChar: 9867 4691 6 1 5 -1 8
+M"i*3W2OYX^jlCb
+BDFChar: 9868 4692 6 1 5 -1 8
+M"i*3W,Nk5-kH@Y
+BDFChar: 9869 4693 6 1 5 0 8
+ORPLXE2[^u+92BA
+BDFChar: 9870 4694 6 1 5 0 8
+W7W53W2OYX+92BA
+BDFChar: 9871 4704 6 1 5 0 7
+E/9=+LkpkC
+BDFChar: 9872 4705 6 1 7 0 7
+E/9=1MMR(E
+BDFChar: 9873 4706 8 1 7 -1 7
+E/9=+LkpkI!WW3#
+BDFChar: 9874 4707 6 1 5 0 7
+E/9=+Lkl<B
+BDFChar: 9875 4708 8 1 7 -1 7
+E/9=+Lkq"I"98E%
+BDFChar: 9876 4709 8 1 7 0 7
+*$XC:+sJ3T
+BDFChar: 9877 4710 6 1 5 0 7
+E/9=+LkpS3
+BDFChar: 9878 4711 8 1 7 -1 7
+E/9=+Lkl=#+ohTC
+BDFChar: 9879 4712 6 1 5 0 8
+M"gshLkpkCL]@DT
+BDFChar: 9880 4713 8 1 7 0 8
+M"gshLlR@KL]@DT
+BDFChar: 9881 4714 8 1 7 -1 8
+M"gshLkpkCNWK1\
+BDFChar: 9882 4715 6 1 5 0 8
+M"gshLkpim#QOi)
+BDFChar: 9883 4716 8 1 7 -1 8
+M"gshLkpkGM?EnZ
+BDFChar: 9884 4717 8 1 7 0 8
+,!GuH,3#=@+ohTC
+BDFChar: 9885 4718 6 1 5 0 8
+M"gshLkpk;J,fQL
+BDFChar: 9886 4719 8 1 7 -1 8
+M"gshLkpim4sBt,
+BDFChar: 9887 4720 6 1 5 0 7
++<Vg%W$!3*
+BDFChar: 9888 4721 6 1 5 0 7
++<Vg%TK">B
+BDFChar: 9889 4722 6 1 5 -1 7
++<Vg%W$!3B#QOi)
+BDFChar: 9890 4723 6 1 5 -1 7
++<Vg%W$!4uJ,fQL
+BDFChar: 9891 4724 6 1 5 -1 7
++<Vg%W$!cB&-)\1
+BDFChar: 9892 4725 6 1 5 0 8
+JD_Ompo#;X+92BA
+BDFChar: 9893 4726 6 1 5 0 8
++Aa1'po#;X+92BA
+BDFChar: 9894 4727 6 1 5 -1 7
++<Vg%W$!5XL]@DT
+BDFChar: 9895 4728 6 1 5 0 8
+M"i)8po#;X+92BA
+BDFChar: 9896 4729 6 1 5 0 8
+M"i)8pn0Sp+92BA
+BDFChar: 9897 4730 6 1 5 -1 8
+M"i)8po#;X3!]Ka
+BDFChar: 9898 4731 6 1 5 -1 8
+M"i)8po#;X^jlCb
+BDFChar: 9899 4732 6 1 5 -1 8
+M"i)8po#;h-kH@Y
+BDFChar: 9900 4733 6 1 5 0 8
+ORPLXpo#;X+92BA
+BDFChar: 9901 4734 6 1 5 0 8
+W7W48po#;X+92BA
+BDFChar: 9902 4735 6 1 5 -1 8
+M"i)8po#;XpkSnM
+BDFChar: 9903 4736 6 1 5 0 7
++Q0a8#RC\A
+BDFChar: 9904 4737 8 1 7 0 7
++Q0a>$4$nC
+BDFChar: 9905 4738 8 1 7 -1 7
++Q0a8#RC\G!WW3#
+BDFChar: 9906 4739 6 1 5 -1 7
++Q0a8#RC_*J,fQL
+BDFChar: 9907 4740 8 1 7 -1 7
++Q0a8#RChG"98E%
+BDFChar: 9908 4741 6 1 5 0 7
++CM^8#RC\A
+BDFChar: 9909 4742 8 1 7 0 8
+"<&QD\-N?G#QOi)
+BDFChar: 9910 4743 8 1 7 -1 8
+"<&QD\-N?G3$82$
+BDFChar: 9911 4744 10 1 9 0 7
++9:="\,[$>$@iE_#QP,1
+BDFChar: 9912 4746 10 1 9 0 7
++9:="\c<3?$\/M5#QP,1
+BDFChar: 9913 4747 8 1 7 -1 7
++Q0a8#RC]"+ohTC
+BDFChar: 9914 4748 8 1 7 -1 7
++Q0a8#Rh&&+92BA
+BDFChar: 9915 4749 10 1 9 0 7
++9:="\c<';%tFq9#QP,1
+BDFChar: 9916 4752 6 2 4 0 7
+J:QQ#+<VdL
+BDFChar: 9917 4753 6 1 5 0 7
+J:QQ;-m0WT
+BDFChar: 9918 4754 6 1 5 -1 7
+J:QQ#+<Vdd#QOi)
+BDFChar: 9919 4755 6 1 5 0 7
+G_gn.+<VdL
+BDFChar: 9920 4756 6 1 5 -1 7
+J:QQ#+<W?d&-)\1
+BDFChar: 9921 4757 6 1 5 0 7
+@%]Ib#RC\A
+BDFChar: 9922 4758 6 1 5 0 8
+&87/Ui#j-b+92BA
+BDFChar: 9923 4759 6 1 5 0 7
+G_gn.+<VdL
+BDFChar: 9924 4760 6 1 5 0 8
+M"i)P#RC\A#QOi)
+BDFChar: 9925 4761 6 1 7 0 8
+M"i)P%LNII#QOi)
+BDFChar: 9926 4762 8 1 7 -1 8
+M"i)P#RC\A%KZV1
+BDFChar: 9927 4763 6 1 5 0 8
+M"i*;Lk+D++92BA
+BDFChar: 9928 4764 8 1 7 -1 8
+M"i)P#RC\E$3U>/
+BDFChar: 9929 4765 6 1 5 0 8
+M"i*;L^47l#QOi)
+BDFChar: 9930 4766 6 1 5 0 8
+M"iZ;OFZ73+92BA
+BDFChar: 9931 4767 6 1 5 -1 8
+M"i*;Lk+D+pkSnM
+BDFChar: 9932 4768 6 1 5 0 7
+J:KnhaG>Y.
+BDFChar: 9933 4769 8 1 7 0 7
+J:KnhaGu.6
+BDFChar: 9934 4770 8 1 7 -1 7
+J:KnhaG>Y4!WW3#
+BDFChar: 9935 4771 6 1 5 0 7
+J:KnhaG:*-
+BDFChar: 9936 4772 8 1 7 -1 7
+J:KnhaG>e4"98E%
+BDFChar: 9937 4773 6 1 5 0 8
+J3\WMYfMWVL]@DT
+BDFChar: 9938 4774 6 1 5 0 7
+J:KnhaG>@s
+BDFChar: 9939 4775 8 1 7 0 8
+M"i)(/2ACn+ohTC
+BDFChar: 9940 4776 6 1 5 0 7
+J:MTpLkpkC
+BDFChar: 9941 4777 8 1 7 0 7
+J:MU!MMR(E
+BDFChar: 9942 4778 8 1 7 -1 7
+J:MTpLkpkI!WW3#
+BDFChar: 9943 4779 6 1 5 0 7
+J:MTpLkl<B
+BDFChar: 9944 4780 8 1 7 -1 7
+J:MTpLkq"I"98E%
+BDFChar: 9945 4781 6 1 5 0 7
+J:MTp8;N(X
+BDFChar: 9946 4782 6 1 5 0 7
+J:MTpLkpS3
+BDFChar: 9947 4783 8 1 7 0 7
++<VXJih@V@
+BDFChar: 9948 4784 10 1 9 0 7
+J,k*"Dubq!ML^N`L]E52
+BDFChar: 9949 4786 10 1 9 0 7
+J,k*"EWD+"Mh$V6L]E52
+BDFChar: 9950 4787 8 1 7 -1 7
+J:MTpLkl=#+ohTC
+BDFChar: 9951 4788 8 1 7 -1 7
+J:MTpLl;]=J,fQL
+BDFChar: 9952 4789 10 1 9 0 7
+J,k*"EWCssO+<%:L]E52
+BDFChar: -1 4791 6 0 0 0 0
+z
+BDFChar: 9953 4792 8 1 7 0 8
+M"i)4+sJ3T+ohTC
+BDFChar: 9954 4793 10 1 9 0 8
+L]I2M+93A],Cgtg+oiee+ohTC
+BDFChar: 9955 4794 10 1 9 -1 8
+L]I2M+93A]+oiee+oiee,CfcE
+BDFChar: 9956 4795 8 1 7 0 8
+M"i)4+sJ34!WW3#
+BDFChar: 9957 4796 10 1 9 -1 8
+L]I2M+93A]+oiee+oihf,(K[o
+BDFChar: 9958 4797 8 1 7 0 8
+M"i)4+qc(D+ohTC
+BDFChar: 9959 4798 8 1 7 0 8
+M"i)4+sJ3R+92BA
+BDFChar: 9960 4800 12 1 11 0 8
+L]I2M+93A],JYLr,![=P+ohTC
+BDFChar: 9961 4802 12 1 11 0 8
+L]I2M+93C3,Cgur+s8'0+ohTC
+BDFChar: 9962 4803 10 1 9 -1 8
+L]I2M+93A]+oiee+ohZE%tFq9
+BDFChar: 9963 4804 10 1 9 -1 8
+L]I2M+93A]+oiee,6.dq56)f+
+BDFChar: 9964 4805 12 1 11 0 8
+L]I2M+93C3,(Lor+s8'0+ohTC
+BDFChar: 9965 4808 6 1 5 2 6
+:oL=kDu]k<
+BDFChar: 9966 4809 8 1 7 1 6
+:oL=kIKBKL
+BDFChar: 9967 4810 6 1 5 -1 6
+:oL=kE$.+G
+BDFChar: 9968 4811 6 1 5 0 6
+:oL=kE$-8'
+BDFChar: 9969 4812 6 1 5 -1 6
+:oL=3+>>2T
+BDFChar: 9970 4813 8 1 7 2 6
+:oLOsDu]k<
+BDFChar: 9971 4814 6 1 5 0 6
+:oL=kE$2pr
+BDFChar: 9972 4815 8 1 7 0 6
+:oLOsE$2pr
+BDFChar: 9973 4816 6 1 5 0 7
+E/9=+Lkpk+
+BDFChar: 9974 4817 6 1 7 0 7
+E/9=1MMR(-
+BDFChar: 9975 4818 8 1 7 -1 7
+E/9=+GR+Qb!WW3#
+BDFChar: 9976 4819 6 1 5 0 7
+E/9=+GR+Q\
+BDFChar: 9977 4820 8 1 7 -1 7
+E/9=+GR+]b"98E%
+BDFChar: 9978 4821 6 1 5 0 8
++<YWZLkpkCDu]k<
+BDFChar: 9979 4822 6 1 5 0 7
+E/9=+n:6%>
+BDFChar: 9980 4824 6 1 5 0 7
+Lkpl^LkpkC
+BDFChar: 9981 4825 8 1 7 0 7
+LkpldMMR(E
+BDFChar: 9982 4826 8 1 7 -1 7
+Lkpl^LkpkI!WW3#
+BDFChar: 9983 4827 6 1 5 0 7
+Lkpl^Lkl<B
+BDFChar: 9984 4828 8 1 7 -1 7
+Lkpl^Lkq"I"98E%
+BDFChar: 9985 4829 8 1 7 0 7
+ih@V\+sJ3T
+BDFChar: 9986 4830 6 1 5 0 7
+Lkpl^LkpS3
+BDFChar: 9987 4831 8 1 7 -1 7
+Lkpl^Lkl=#+ohTC
+BDFChar: 9988 4832 10 1 9 0 7
+j+*kS+oje,+oiee+oiee
+BDFChar: 9989 4833 10 1 9 0 7
+j+*kS+ojiX,(Lj;+oiee
+BDFChar: 9990 4834 10 1 9 -1 7
+j+*kS+oje,+oiee+oij<!.Y%L
+BDFChar: 9991 4835 10 1 9 0 7
+j+*kS+oje,+oiee!WW9%
+BDFChar: 9992 4836 10 1 9 -1 7
+j+*kS+oje,+oiee,6/p<!<<*"
+BDFChar: 9993 4837 10 1 9 0 8
+huH,pidda'4occ,+oiee+ohTC
+BDFChar: 9994 4838 10 1 9 0 7
+j+*kS+oje,+oiee+93Ma
+BDFChar: 9995 4839 10 1 9 -1 7
+j+*kS+oje,+oiee!WWa]#_2mT
+BDFChar: 9996 4840 6 1 5 0 7
+E/9<h5X6G7
+BDFChar: 9997 4841 6 1 5 0 7
+E/9<h5^4\"
+BDFChar: 9998 4842 8 1 7 0 7
+E/9<h89ca2
+BDFChar: 9999 4843 6 1 5 -1 7
+E/9<h5X6IMJ,fQL
+BDFChar: 10000 4844 8 1 7 0 7
+E/9<h5^Y%,
+BDFChar: 10001 4845 6 1 5 -1 7
+E/9<h5X6aeJ,fQL
+BDFChar: 10002 4846 8 1 7 0 7
+E/ofp5X6G7
+BDFChar: 10003 4847 10 1 9 0 7
+)uq46,(TRkO8ogl#QP,1
+BDFChar: 10004 4848 6 1 5 -1 7
+E/9<h5X6IeL]@DT
+BDFChar: 10005 4849 8 1 7 0 7
+E/9<h5kp?H
+BDFChar: 10006 4850 8 1 7 -1 7
+E/9<h5kp-F!WW3#
+BDFChar: 10007 4851 6 1 5 0 7
+E/9<h5kp-@
+BDFChar: 10008 4852 8 1 7 -1 7
+E/9<h5X6UkKE(uP
+BDFChar: 10009 4853 8 1 7 -1 7
+E/ofp5X6IeL]@DT
+BDFChar: 10010 4854 6 1 5 0 7
+E/9<h5^8*8
+BDFChar: 10011 4855 8 1 7 -1 7
+E/9<h5kp.!+ohTC
+BDFChar: 10012 4856 6 1 5 -1 7
++E3-mE'PQ@L]@DT
+BDFChar: 10013 4857 8 1 7 0 7
++E3-U5kp?H
+BDFChar: 10014 4858 8 1 7 -1 7
++E3-U5kp-F!WW3#
+BDFChar: 10015 4859 6 1 5 0 7
++E3-U5kp-@
+BDFChar: 10016 4860 8 1 7 -1 7
++E3-mE'P]FKE(uP
+BDFChar: 10017 4861 8 1 7 -1 7
++E3?uE'PQ@L]@DT
+BDFChar: 10018 4862 6 1 5 0 7
++E3-U5^8*8
+BDFChar: 10019 4863 8 1 7 -1 7
++E3-U5kp.!+ohTC
+BDFChar: 10020 4864 6 1 5 -1 8
+M"i*3Li>U%pkSnM
+BDFChar: 10021 4865 8 1 7 0 8
+M"kqFE'X2Y$31&+
+BDFChar: 10022 4866 8 1 7 -1 8
+M"kqFE'X2S%KZV1
+BDFChar: 10023 4867 6 1 7 0 8
+M"kqFE'X2Y$31&+
+BDFChar: 10024 4868 8 1 7 -1 8
+M"i*3Li>U)qLehK
+BDFChar: 10025 4869 8 1 7 -1 8
+M"i*3NcIB-pkSnM
+BDFChar: 10026 4870 6 1 5 0 8
+M"kqFE'SZ(J,fQL
+BDFChar: 10027 4871 8 1 7 -1 8
+M"kqFE'X2S4sBt,
+BDFChar: 10028 4872 6 1 5 0 7
+E/4c*#RC\A
+BDFChar: 10029 4873 8 1 7 0 7
+E/4c0$4$nC
+BDFChar: 10030 4874 8 1 7 -1 7
+E/4c*#RC\G!WW3#
+BDFChar: 10031 4875 6 1 5 -1 7
+E/4c*#RD""J,fQL
+BDFChar: 10032 4876 8 1 7 -1 7
+E/4c*#RChG"98E%
+BDFChar: 10033 4877 6 1 5 0 7
+E2Z;5#RC\A
+BDFChar: 10034 4878 6 1 5 0 7
++<YWZ#RC\A
+BDFChar: 10035 4879 6 1 5 -1 7
++<YWZ#RC_2J,fQL
+BDFChar: 10036 4880 10 1 9 0 7
+Dub[o#QPA8$@iE_#QP,1
+BDFChar: 10037 4882 10 1 9 0 7
+Dub[o$31P9$\/M5#QP,1
+BDFChar: 10038 4883 8 1 7 0 7
+E/4c*#X0F6
+BDFChar: 10039 4884 8 1 7 -1 7
+E/4c*#Rh(<J,fQL
+BDFChar: 10040 4885 10 1 9 0 7
+Dub[o$31D5%tFq9#QP,1
+BDFChar: 10041 4888 6 1 5 0 8
+M"i*3L^47l#QOi)
+BDFChar: 10042 4889 8 1 7 0 8
+M"i*3L^jat#QOi)
+BDFChar: 10043 4890 8 1 7 -1 8
+M"i*3L^47l%KZV1
+BDFChar: 10044 4891 6 1 5 -1 8
+M"i*3L^47ln:1K=
+BDFChar: 10045 4892 8 1 7 -1 8
+M"i*3L^47p$3U>/
+BDFChar: 10046 4893 6 1 5 0 8
+M"i*3W(71"#QOi)
+BDFChar: 10047 4894 6 1 5 0 8
+M"jecL^47l#QOi)
+BDFChar: 10048 4895 8 1 7 -1 8
+M"i*3L^47l4sBt,
+BDFChar: 10049 4896 8 1 7 0 7
+Cm'sEP*1uk
+BDFChar: 10050 4897 10 1 9 0 7
+C]KUuOoU\rP(8\qOoUXF
+BDFChar: 10051 4898 10 1 9 -1 7
+C]KUuOoUXFOoUXFOoU\r!.Y%L
+BDFChar: 10052 4899 8 1 7 0 7
+Cm'sEP*,kJ
+BDFChar: 10053 4900 10 1 9 -1 7
+C]KUuOoUXFOoUXFP5pbr!<<*"
+BDFChar: 10054 4901 8 1 7 0 7
+Cm'sEP)9MN
+BDFChar: 10055 4902 8 1 7 0 7
+Cm'sEP*1?G
+BDFChar: 10056 4903 10 1 9 -1 7
+C]KUuOoUXFOoUXF!WWa]#_2mT
+BDFChar: 10057 4904 10 1 9 -1 7
+C]KUuOoUXFOoUXFgAn[48H8_j
+BDFChar: 10058 4905 10 1 9 -1 7
+C]KUuOoU\rP(8\qgAn[48H8_j
+BDFChar: 10059 4906 10 1 9 -1 7
+C]KUuOoUXFOoUXFg&SU48:U[?
+BDFChar: 10060 4907 10 1 9 -1 7
+C]KUuOoUXFg&SP]9)o$D!<<*"
+BDFChar: 10061 4908 12 1 11 -1 7
+C]KUuOoU]]P+[t'gAn[48H8_j
+BDFChar: 10062 4909 10 1 9 -1 7
+C]KUuOoUXFdf?Cu9`PM#"98E%
+BDFChar: 10063 4910 10 1 9 -1 7
+C]KUuOoUXFRfJb)aT.t65QCca
+BDFChar: 10064 4911 10 1 9 -1 7
+C]KUuOoUXFg&SP]8cTBP#_2mT
+BDFChar: 10065 4912 6 1 5 0 8
++<XL::`rSjL]@DT
+BDFChar: 10066 4913 8 1 7 0 8
++<XL::`s)%L]@DT
+BDFChar: 10067 4914 8 1 7 -1 8
++<XL::`rSjNWK1\
+BDFChar: 10068 4915 6 1 5 0 8
++<XL::gf@j#QOi)
+BDFChar: 10069 4916 6 1 7 -1 8
++<XL::`rSnM?EnZ
+BDFChar: 10070 4917 8 1 7 0 8
++<XL@;BSelL]@DT
+BDFChar: 10071 4918 6 1 5 0 8
++<XL::bYFjJ,fQL
+BDFChar: 10072 4919 8 1 7 -1 8
++<YWZ:gf@j4sBt,
+BDFChar: 10073 4920 6 1 5 0 7
+E/9<H+AdlM
+BDFChar: 10074 4921 8 1 7 0 7
+E/9<H+C9q]
+BDFChar: 10075 4922 8 1 7 -1 7
+E/9<H+AdlS!WW3#
+BDFChar: 10076 4923 6 1 5 0 7
+E/9<H@#tX"
+BDFChar: 10077 4924 6 1 7 -1 7
+E/9<H+Ae#S"98E%
+BDFChar: 10078 4925 8 1 7 0 7
+E/ofP+AdlM
+BDFChar: 10079 4926 6 1 5 0 7
+E/9<H0M$_E
+BDFChar: 10080 4927 8 1 7 -1 7
+E/9<H@#tXX+ohTC
+BDFChar: 10081 4928 6 1 5 0 7
+E/9>FLkpk+
+BDFChar: 10082 4929 6 1 7 0 7
+E/9>LMMR(-
+BDFChar: 10083 4930 8 1 7 -1 7
+E/=:FGR+Qb!WW3#
+BDFChar: 10084 4931 6 1 5 0 7
+E/=:FGR+Q\
+BDFChar: 10085 4932 8 1 7 -1 7
+E/=:FGR+]b"98E%
+BDFChar: 10086 4933 6 1 5 0 8
++<YWZM"ld^Du]k<
+BDFChar: 10087 4934 6 1 5 0 7
+E/=:Fn:6%>
+BDFChar: 10088 4935 8 1 7 0 7
+*$YBV4<Pah
+BDFChar: 10089 4936 6 1 5 -1 7
+&.fsLJA@iQ#QOi)
+BDFChar: 10090 4937 6 1 5 0 8
++<WqbT_Kp#J,fQL
+BDFChar: 10091 4938 6 1 5 0 7
+&.fsLJAA,Y
+BDFChar: 10092 4939 6 1 5 0 8
++<WqbT_KoX+92BA
+BDFChar: 10093 4940 6 1 5 0 7
+&.fsLJ<6`!
+BDFChar: 10094 4941 6 1 5 0 7
+G_j/.pa@7-
+BDFChar: 10095 4942 6 1 5 -1 7
+E2\kKJA@iQ#QOi)
+BDFChar: 10096 4943 6 1 5 -1 8
++<WqbT_KoXpkSnM
+BDFChar: 10097 4944 6 1 5 0 7
+po#;X+<VdL
+BDFChar: 10098 4945 6 1 5 0 7
+po#;p-m0WT
+BDFChar: 10099 4946 6 1 5 -1 7
+po#;X+<Vdd#QOi)
+BDFChar: 10100 4947 6 1 5 -1 7
+po#;X+<VfBJ,fQL
+BDFChar: 10101 4948 6 1 5 -1 7
+po#;X+<W?d&-)\1
+BDFChar: 10102 4949 6 1 5 0 7
+po#;X&.fBa
+BDFChar: 10103 4950 6 1 5 0 7
+po#<#5_+B8
+BDFChar: 10104 4951 6 1 5 -1 7
+po#;X+<Vg%L]@DT
+BDFChar: 10105 4952 6 1 5 0 8
+M"i)85_+B@p](9o
+BDFChar: 10106 4953 10 1 9 -1 8
+6i_T7&-.(XWW9%!7K<Ji"+UB%
+BDFChar: 10107 4954 6 1 5 0 8
+M"i)85_-YKp](9o
+BDFChar: 10108 4957 6 1 5 9 9
+VuQet
+BDFChar: 10109 4958 6 3 3 9 9
+J,fQL
+BDFChar: 10110 4959 6 2 4 9 9
+TE"rl
+BDFChar: 10111 4960 8 1 7 1 7
+&4@q0-q"UH
+BDFChar: 10112 4961 6 2 3 2 6
+^q]rc^]4?7
+BDFChar: 10113 4962 6 1 5 2 6
+f[p2VfDkmO
+BDFChar: 10114 4963 6 1 4 2 8
+n,Qj(!+917
+BDFChar: 10115 4964 6 1 4 0 8
+n,Qj(!+917n,NFg
+BDFChar: 10116 4965 6 1 4 1 7
+?sj!(!+917
+BDFChar: 10117 4966 6 1 5 2 6
+^q_qF^]4?7
+BDFChar: 10118 4967 6 2 3 0 7
+^q]rc^];0c
+BDFChar: 10119 4968 10 1 8 0 7
+(u)qFgVXjF
+BDFChar: 10120 4969 6 1 5 -2 9
+p])EZ5]DO8Li<@h
+BDFChar: 10121 4970 6 1 5 -2 9
+p],8hM"#raLi<@h
+BDFChar: 10122 4971 6 1 5 -2 9
+p]1)FJ:N0#J:IXp
+BDFChar: 10123 4972 6 1 5 -2 9
+p],8hLkpkCLi<@h
+BDFChar: 10124 4973 6 1 5 -2 9
+p])EZ5]D7(Li<@h
+BDFChar: 10125 4974 6 1 5 -2 9
+p]0fF&0N)L-kHCR
+BDFChar: 10126 4975 6 1 5 -2 9
+p]0fF&0N)<3!]NZ
+BDFChar: 10127 4976 6 1 5 -2 9
+p]1)f+<VdLpkSqF
+BDFChar: 10128 4977 6 1 5 -2 9
+p]-,+pkX`^Li<@h
+BDFChar: 10129 4978 6 1 5 -2 9
+p])EZ+<VdL+<U[Z
+BDFChar: 10130 4979 6 1 5 -2 9
+p]1(35d8=cLkl'+
+BDFChar: 10131 4980 6 1 5 -2 9
+p].OsW2QYnW+Z2+
+BDFChar: 10132 4981 6 1 5 -2 9
+p].7kW2OqH#RCG*
+BDFChar: 10133 4982 6 1 5 -2 9
+p]-,+Lkp9]#RCG*
+BDFChar: 10134 4983 6 1 5 -2 9
+p]1)f+<V4,pkSqF
+BDFChar: 10135 4984 6 1 5 -2 9
+p],93OFVk3n.5Tp
+BDFChar: 10136 4985 6 1 5 -2 9
+p]1(c:f'tb:f%/e
+BDFChar: 10137 4986 6 1 5 -2 9
+p]+]p3!]cq#RCG*
+BDFChar: 10138 4987 6 1 5 -2 9
+p],8hLktPNJ:IXp
+BDFChar: 10139 4988 10 1 9 -2 9
+s*t(L@fVaDP^qosKE-Z*quDBM!!*%L
 BDFRefChar: 1607 1552 0 0 N
 BDFRefChar: 1608 1551 0 0 N
 BDFRefChar: 1609 1549 0 0 N
