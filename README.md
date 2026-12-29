@@ -62,7 +62,7 @@ A full character map is available at [猫.dev].
   - [ ] `U+1000..U+109F` Myanmar
   - [x] `U+10A0..U+10FF` Georgian
   - [x] `U+1100..U+11FF` Hangul Jamo
-  - [ ] `U+1200..U+137F` Ethiopic
+  - [x] `U+1200..U+137F` Ethiopic
   - [ ] `U+1380..U+139F` Ethiopic Supplement
   - [x] `U+13A0..U+13FF` Cherokee
   - [x] `U+1400..U+167F` Unified Canadian Aboriginal Syllabics
