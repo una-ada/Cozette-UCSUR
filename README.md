@@ -63,12 +63,12 @@ A full character map is available at [猫.dev].
   - [x] `U+10A0..U+10FF` Georgian
   - [x] `U+1100..U+11FF` Hangul Jamo
   - [x] `U+1200..U+137F` Ethiopic
-  - [ ] `U+1380..U+139F` Ethiopic Supplement
+  - [x] `U+1380..U+139F` Ethiopic Supplement
   - [x] `U+13A0..U+13FF` Cherokee
   - [x] `U+1400..U+167F` Unified Canadian Aboriginal Syllabics
   - [x] `U+1680..U+169F` Ogham
   - [x] `U+16A0..U+16FF` Runic
-  - [ ] `U+1700..U+171F` Tagalog
+  - [x] `U+1700..U+171F` Tagalog
   - [ ] `U+1720..U+173F` Hanunoo
   - [ ] `U+1740..U+175F` Buhid
   - [ ] `U+1760..U+177F` Tagbanwa
