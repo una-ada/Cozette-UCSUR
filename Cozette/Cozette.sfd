@@ -4,7 +4,7 @@ FullName: Cozette-(U)CSUR
 FamilyName: CozetteUCSUR
 Weight: Regular
 Copyright: (c) 2020-2026 Una Ada <un@xn--z7x.dev>, Samhain <samhain@moonwit.ch> & contributors <https://github.com/the-moonwitch/Cozette/contributors>
-Version: 1.1
+Version: 1.2.0
 ItalicAngle: 0
 UnderlinePosition: -100
 UnderlineWidth: 50
@@ -21,7 +21,7 @@ OS2Version: 1
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: -2082812035
-ModificationTime: 1798732351
+ModificationTime: 1798733340
 PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
