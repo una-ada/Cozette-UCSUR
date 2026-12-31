@@ -94,6 +94,11 @@ def fix_ttf(ttfpath: Path, filename: str, name: str):
                 f'f = open("{ttfpath}"); '
                 f"f.os2_version = 4; "
                 f"f.os2_weight_width_slope_only = True; "
+                # add thai gsub table to avoid HarfBuzz's legacy fallback
+                # at some point i ought to add real gsub tables
+                f'f.addLookup("dummy", "gsub_ligature", None, (("ccmp",(("thai", ("dflt")),)),)); '
+                f'f.addLookupSubtable("dummy", "dummy-1"); '
+                f'f["uni0E01"].addPosSub("dummy-1", ("notsubset", "uni28CA")); '
                 f'f.save("{sfd.name}")\''
             ],
             cwd=BUILD_DIR,
