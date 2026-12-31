@@ -20,9 +20,9 @@ from cozette_builder.scanner import (
 
 REPO_ROOT = Path(__file__).resolve().parent
 BUILD_DIR = REPO_ROOT / "build"
-FONTNAME = "CozetteUCSUR"
+FONTNAME = "Cozette UCSUR"
+VERSION = "1.2.0"
 SFDPATH = REPO_ROOT / "Cozette" / "Cozette.sfd"
-
 
 @dataclass
 class Generate:
@@ -77,16 +77,10 @@ def gen_bitmap_formats(sfd_path: Path, prefix: str) -> Path:
     return bdf_path
 
 
-def fix_ttf(ttfpath: Path, name: str):
+def fix_ttf(ttfpath: Path, filename: str, name: str):
     print(crayons.yellow(f"Generating TTF for {name}..."))
-    version = "1.0"
-    with SFDPATH.open() as f:
-        for line in f.readlines():
-            if line.startswith("Version "):
-                version = line.split()[1]
-                break
-    if name.endswith("Bold"):
-        family_name = name.removesuffix("Bold")
+    if name.endswith("-bold"):
+        family_name = name.removesuffix("-bold")
         style_name = "Bold"
         weight = 700
     else:
@@ -119,7 +113,7 @@ def fix_ttf(ttfpath: Path, name: str):
                 f'SetTTFName(0x409, 2, "{style_name}")',
                 f'SetTTFName(0x409, 3, "{family_name} {style_name}")',
                 f'SetTTFName(0x409, 4, "{family_name} {style_name}")',
-                f'SetTTFName(0x409, 5, "{version}")',
+                f'SetTTFName(0x409, 5, "{VERSION}")',
                 f'SetTTFName(0x409, 6, "{family_name}-{style_name}")',
                 f'SetTTFName(0x409, 8, "Ines <ines@moonwit.ch>, Una Ada <una@xn--z7x.dev>")',
                 f'SetTTFName(0x409, 9, "Ines <ines@moonwit.ch>, Una Ada <una@xn--z7x.dev>")',
@@ -127,11 +121,11 @@ def fix_ttf(ttfpath: Path, name: str):
                 f'SetTTFName(0x409, 13, LoadStringFromFile({repr(str((REPO_ROOT / "LICENSE").resolve()))}))',
                 'SetTTFName(0x409, 14, "https://github.com/una-ada/Cozette-UCSUR/blob/master/LICENSE")',
                 f'SetOS2Value("Weight", {weight})',
-                f'Generate("{name}.dfont")',
-                f'Generate("{name}.otf")',
-                f'Generate("{name}.ttf")',
-                f'Generate("{name}.woff")',
-                f'Generate("{name}.woff2")',
+                f'Generate("{filename}.dfont")',
+                f'Generate("{filename}.otf")',
+                f'Generate("{filename}.ttf")',
+                f'Generate("{filename}.woff")',
+                f'Generate("{filename}.woff2")',
             ]
         )
         with NamedTemporaryFile(mode="w+", suffix=".pe") as f:
@@ -148,7 +142,7 @@ def fix_ttf(ttfpath: Path, name: str):
     # No idea why this doesn't work without shell=True
     ttfpath.unlink()
 
-def gen_versions(bdf_path: Path, font_name: str, filename_prefix: str):
+def gen_versions(bdf_path: Path, font_name: str, filename_prefix: str, version: str):
 
     def bnp_invoc_ttf(name: str, format: str):
         return [
@@ -172,22 +166,27 @@ def gen_versions(bdf_path: Path, font_name: str, filename_prefix: str):
             "-f",
             "psf",
             "-o",
-            BUILD_DIR / f"{filename_prefix}.psf",
+            BUILD_DIR / f"{filename_prefix}-{version}.psf",
             bdf_path,
         ],
         check=True,
     )
     subprocess.run(
-        bnp_invoc_ttf(f"{font_name}Vector", "ttf") + [bdf_path], check=True
+        bnp_invoc_ttf(f"{filename_prefix}-vector-{version}", "ttf") + [bdf_path], check=True
     )
     subprocess.run(
-        bnp_invoc_ttf(f"{font_name}VectorBold", "ttf") + ["-b", bdf_path],
+        bnp_invoc_ttf(f"{filename_prefix}-vector-bold-{version}", "ttf") + ["-b", bdf_path],
         check=True,
     )
     print(crayons.yellow("Fixing TTF variants..."))
-    fix_ttf(BUILD_DIR / f"{font_name}Vector_tmp.ttf", f"{font_name}Vector")
     fix_ttf(
-        BUILD_DIR / f"{font_name}VectorBold_tmp.ttf", f"{font_name}VectorBold"
+        BUILD_DIR / f"{filename_prefix}-vector-{version}_tmp.ttf",
+        f"{filename_prefix}-vector-{version}",
+        f"{font_name}")
+    fix_ttf(
+        BUILD_DIR / f"{filename_prefix}-vector-bold-{version}_tmp.ttf",
+        f"{filename_prefix}-vector-bold-{version}",
+        f"{font_name}Bold"
     )
     print(crayons.green("Done!"))
 
@@ -225,10 +224,10 @@ if __name__ == "__main__":
         rmtree(BUILD_DIR, ignore_errors=True)
         BUILD_DIR.mkdir(exist_ok=True)
         print(crayons.blue(f"Building bitmap formats for {FONTNAME}..."))
-        bdf_path = gen_bitmap_formats(SFDPATH, FONTNAME.lower())
+        bdf_path = gen_bitmap_formats(SFDPATH, f"{FONTNAME.lower().replace(" ", "-")}-{VERSION}")
         print(crayons.green("Done!", bold=True))
         print(crayons.blue(f"Building versions for {FONTNAME}..."))
-        gen_versions(bdf_path, FONTNAME, FONTNAME.lower())
+        gen_versions(bdf_path, FONTNAME, FONTNAME.lower().replace(" ", "-"), VERSION)
         print(crayons.green("Done!", bold=True))
     elif args.action == "changelog":
         get_changelog()
