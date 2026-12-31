@@ -79,8 +79,8 @@ def gen_bitmap_formats(sfd_path: Path, prefix: str) -> Path:
 
 def fix_ttf(ttfpath: Path, filename: str, name: str):
     print(crayons.yellow(f"Generating TTF for {name}..."))
-    if name.endswith("-bold"):
-        family_name = name.removesuffix("-bold")
+    if name.endswith("Bold"):
+        family_name = name.removesuffix("Bold")
         style_name = "Bold"
         weight = 700
     else:
@@ -182,11 +182,11 @@ def gen_versions(bdf_path: Path, font_name: str, filename_prefix: str, version: 
     fix_ttf(
         BUILD_DIR / f"{filename_prefix}-vector-{version}_tmp.ttf",
         f"{filename_prefix}-vector-{version}",
-        f"{font_name}")
+        f"{font_name.replace(" ", "")}Vector")
     fix_ttf(
         BUILD_DIR / f"{filename_prefix}-vector-bold-{version}_tmp.ttf",
         f"{filename_prefix}-vector-bold-{version}",
-        f"{font_name}Bold"
+        f"{font_name.replace(" ", "")}VectorBold"
     )
     print(crayons.green("Done!"))
 
