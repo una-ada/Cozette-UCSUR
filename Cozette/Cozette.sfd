@@ -21,7 +21,7 @@ OS2Version: 1
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: -2082812035
-ModificationTime: 1798548127
+ModificationTime: 1798729707
 PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
@@ -119,11 +119,11 @@ DisplaySize: 13
 AntiAlias: 1
 FitToEm: 0
 WidthSeparation: 307
-WinInfo: 4784 16 14
+WinInfo: 4880 16 14
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 524288 262144 174762 0 -1048576 174762 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-BeginChars: 1114112 10140
+BeginChars: 1114112 10166
 
 StartChar: uni0000
 Encoding: 0 0 0
@@ -82040,8 +82040,190 @@ Width: 2048
 Flags: HW
 LayerCount: 2
 EndChar
+
+StartChar: uni138B
+Encoding: 5003 5003 10140
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni138C
+Encoding: 5004 5004 10141
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni138D
+Encoding: 5005 5005 10142
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni138E
+Encoding: 5006 5006 10143
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni138F
+Encoding: 5007 5007 10144
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1385
+Encoding: 4997 4997 10145
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1386
+Encoding: 4998 4998 10146
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1388
+Encoding: 5000 5000 10147
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1389
+Encoding: 5001 5001 10148
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni138A
+Encoding: 5002 5002 10149
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1387
+Encoding: 4999 4999 10150
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1380
+Encoding: 4992 4992 10151
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1381
+Encoding: 4993 4993 10152
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1382
+Encoding: 4994 4994 10153
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1383
+Encoding: 4995 4995 10154
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1384
+Encoding: 4996 4996 10155
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1390
+Encoding: 5008 5008 10156
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1391
+Encoding: 5009 5009 10157
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1392
+Encoding: 5010 5010 10158
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1393
+Encoding: 5011 5011 10159
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1394
+Encoding: 5012 5012 10160
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1395
+Encoding: 5013 5013 10161
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1396
+Encoding: 5014 5014 10162
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1397
+Encoding: 5015 5015 10163
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1398
+Encoding: 5016 5016 10164
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
+
+StartChar: uni1399
+Encoding: 5017 5017 10165
+Width: 2048
+Flags: HW
+LayerCount: 2
+EndChar
 EndChars
-BitmapFont: 13 10143 10 3 1
+BitmapFont: 13 10169 10 3 1
 BDFStartProperties: 42
 FONT 1 "-una-CozetteUCSUR-Medium-R-Normal--13-120-75-75-M-60-ISO10646-1"
 COMMENT 0 "(c) 2020-2026 Una Ada <una@xn--z7x.dev>, Samhain <samhain@moonwit.ch> & contributors <https://github.com/the-moonwitch/Cozette/contributors>"
@@ -102374,6 +102556,58 @@ BDFChar: 10138 4987 6 1 5 -2 7
 p],8hM"#p[!;HNo
 BDFChar: 10139 4988 8 1 7 -2 7
 rW$btP5LD4!<)ru
+BDFChar: 10140 5003 9 1 8 0 5
+E/9&DV/cP9
+BDFChar: 10141 5004 8 1 7 0 5
+p`M[K,Tm'e
+BDFChar: 10142 5005 8 1 7 0 5
+p`LhE-6N9g
+BDFChar: 10143 5006 6 1 5 -1 5
+p`L\5..D`e
+BDFChar: 10144 5007 8 1 7 0 5
+p`M[;'G(6E
+BDFChar: 10145 4997 10 1 8 0 5
+E/K[6Lkl$2
+BDFChar: 10146 4998 8 1 7 -1 5
+E/9=/$N,DS
+BDFChar: 10147 5000 6 1 5 0 5
+n>MH,TPsl2
+BDFChar: 10148 5001 6 1 5 0 5
+ORSXqTPsl2
+BDFChar: 10149 5002 6 1 5 -3 5
+J:N1>W,Nk%+92BA
+BDFChar: 10150 4999 10 1 9 0 5
+)uq/_irGg(,6/nf
+BDFChar: 10151 4992 10 1 9 0 5
+HiU/HWrT/MWrPNf
+BDFChar: 10152 4993 12 1 10 -3 5
+HiU0sX+74cWW5Kg!WW9%!WW3#
+BDFChar: 10153 4994 8 1 7 -3 5
+I&a3HW^[*uqu?]s
+BDFChar: 10154 4995 10 1 9 -3 5
+HiU/HWrT/MWrQZ1+93Ma+92BA
+BDFChar: 10155 4996 8 1 7 0 5
+E/9I1N/.H6
+BDFChar: 10156 5008 6 2 3 0 1
+^q]pM
+BDFChar: 10157 5009 6 1 4 0 1
+ORN5M
+BDFChar: 10158 5010 6 2 3 0 7
+^q]rc^];0c
+BDFChar: 10159 5011 6 2 3 0 4
+^q]rc^]4?7
+BDFChar: 10160 5012 6 1 4 0 1
+n;mVM
+BDFChar: 10161 5013 6 1 5 0 1
+#l"B"
+BDFChar: 10162 5014 6 2 3 0 1
+5em@"
+BDFChar: 10163 5015 6 1 5 0 0
+p](9o
+BDFChar: 10164 5016 6 1 5 0 1
+T_JKe
+BDFChar: 10165 5017 6 2 4 0 5
+J:QRNJ:IV"
 BDFRefChar: 1607 1552 0 0 N
 BDFRefChar: 1608 1551 0 0 N
 BDFRefChar: 1609 1549 0 0 N
